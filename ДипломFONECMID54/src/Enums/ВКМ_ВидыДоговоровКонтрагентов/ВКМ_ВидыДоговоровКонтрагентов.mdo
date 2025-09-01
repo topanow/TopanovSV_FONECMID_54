@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="17dcadf8-2fe7-4b89-add8-aea067a4f221">
+  <producedTypes>
+    <refType typeId="52589043-2257-4ca4-bb81-bcf032c7f18f" valueTypeId="f61100f3-95b0-4559-831b-716738aaffbd"/>
+    <listType typeId="fff9a333-86c9-4de0-bba2-3e7b8e76cd60" valueTypeId="15703d60-ce9e-4983-aa99-1d5baae6f043"/>
+    <managerType typeId="29099d57-7f26-4f99-97f9-30c8e07da6e0" valueTypeId="2d44bc4b-2c74-480e-af01-9a6444b38cd2"/>
+  </producedTypes>
+  <name>ВКМ_ВидыДоговоровКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВКМ виды договоров контрагентов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Enum>
