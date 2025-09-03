@@ -153,7 +153,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="e1b3f689-4049-488a-9863-8065d98190fc">
-    <name>ПериодДействияДоговора</name>
+    <name>ВКМ_ПериодДействияДоговора</name>
     <synonym>
       <key>ru</key>
       <value>Период действия договора</value>
@@ -171,7 +171,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="379b563a-e9c8-423c-85d5-0a9ef02f7266">
-    <name>СуммаАбонентскойПлаты</name>
+    <name>ВКМ_СуммаАбонентскойПлаты</name>
     <synonym>
       <key>ru</key>
       <value>Сумма абонентской платы</value>
@@ -190,7 +190,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="0969861e-f0a1-492a-b5c8-0243fd0032fe">
-    <name>СтоимостьЧасаРаботы</name>
+    <name>ВКМ_СтоимостьЧасаРаботы</name>
     <synonym>
       <key>ru</key>
       <value>Стоимость часа работы</value>

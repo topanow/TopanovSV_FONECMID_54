@@ -23,13 +23,15 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВКМ_ОбслуживаниеКлиента.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ВКМ_ОбслуживаниеКлиента.Form.ФормаСписка</defaultListForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="597b90ef-bea9-4a08-8699-aa121535b57d">
     <name>ВКМ_Клиент</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ клиент</value>
+      <value>Клиент</value>
     </synonym>
     <type>
       <types>CatalogRef.Контрагенты</types>
@@ -44,7 +46,7 @@
     <name>ВКМ_Договор</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ договор</value>
+      <value>Договор</value>
     </synonym>
     <type>
       <types>CatalogRef.ДоговорыКонтрагентов</types>
@@ -59,7 +61,7 @@
     <name>ВКМ_Специалист</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ специалист</value>
+      <value>Специалист</value>
     </synonym>
     <type>
       <types>CatalogRef.Пользователи</types>
@@ -74,7 +76,7 @@
     <name>ВКМ_ДатаПроведенияРабот</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ дата проведения работ</value>
+      <value>Дата проведения работ</value>
     </synonym>
     <type>
       <types>Date</types>
@@ -92,7 +94,7 @@
     <name>ВКМ_ВремяНачалаРаботПлан</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ время начала работ (план)</value>
+      <value>Время начала работ (план)</value>
     </synonym>
     <type>
       <types>Date</types>
@@ -110,7 +112,7 @@
     <name>ВКМ_ВремяОкончанияРаботПлан</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ время окончания работ (план)</value>
+      <value>Время окончания работ (план)</value>
     </synonym>
     <type>
       <types>Date</types>
@@ -128,7 +130,7 @@
     <name>ВКМ_ОписаниеПроблемы</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ описание проблемы</value>
+      <value>Описание проблемы</value>
     </synonym>
     <type>
       <types>String</types>
@@ -146,7 +148,7 @@
     <name>ВКМ_Комментарий</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ комментарий</value>
+      <value>Комментарий</value>
     </synonym>
     <type>
       <types>String</types>
@@ -158,6 +160,24 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="9e29ca10-8325-415e-8893-cac26e4b22e5">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="2c5cd4bc-1eb4-4ce8-a8e7-3214cc88ec7e">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <tabularSections uuid="29802d8a-a72e-4261-8f61-0ba1fdb89fe2">
     <producedTypes>
       <objectType typeId="250e55fd-fed2-4483-89f7-5b272cd366fd" valueTypeId="b3fff811-a949-4a0f-93f3-f281aeeed87c"/>
@@ -172,13 +192,47 @@
       <name>ВКМ_ОписаниеРабот</name>
       <synonym>
         <key>ru</key>
-        <value>ВКМ описание работ</value>
+        <value>Описание работ</value>
       </synonym>
       <type>
         <types>String</types>
         <stringQualifiers>
           <length>100</length>
         </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5600ed33-26c2-421b-8c2c-aa9680e82355">
+      <name>ВКМ_ФактическиПотраченоЧасов</name>
+      <synonym>
+        <key>ru</key>
+        <value>Фактически потрачено часов</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2e567ffe-1e30-4657-979f-da034d5e085f">
+      <name>ВКМ_ЧасыКОплатеКлиенту</name>
+      <synonym>
+        <key>ru</key>
+        <value>Часы к оплате клиенту</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
