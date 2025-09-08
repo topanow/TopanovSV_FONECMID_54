@@ -153,7 +153,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="e1b3f689-4049-488a-9863-8065d98190fc">
-    <name>ВКМ_ПериодДействияДоговора</name>
+    <name>ВКМ_НачалоДействияДоговора</name>
     <synonym>
       <key>ru</key>
       <value>Период действия договора</value>
@@ -201,6 +201,24 @@
         <precision>10</precision>
         <scale>2</scale>
       </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a03940d3-b746-4102-8c7e-cef58d16af66">
+    <name>ВКМ_ОкончаниеДействияДоговора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период действия договора</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
