@@ -156,13 +156,13 @@
     <name>ВКМ_НачалоДействияДоговора</name>
     <synonym>
       <key>ru</key>
-      <value>Период действия договора</value>
+      <value>НачалоДействияДоговора</value>
     </synonym>
     <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>10</length>
-      </stringQualifiers>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -179,7 +179,7 @@
     <type>
       <types>Number</types>
       <numberQualifiers>
-        <precision>10</precision>
+        <precision>15</precision>
         <scale>2</scale>
       </numberQualifiers>
     </type>
@@ -198,7 +198,7 @@
     <type>
       <types>Number</types>
       <numberQualifiers>
-        <precision>10</precision>
+        <precision>15</precision>
         <scale>2</scale>
       </numberQualifiers>
     </type>
@@ -212,13 +212,13 @@
     <name>ВКМ_ОкончаниеДействияДоговора</name>
     <synonym>
       <key>ru</key>
-      <value>Период действия договора</value>
+      <value>ОкончаниеДействияДоговора</value>
     </synonym>
     <type>
-      <types>String</types>
-      <stringQualifiers>
-        <length>10</length>
-      </stringQualifiers>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
