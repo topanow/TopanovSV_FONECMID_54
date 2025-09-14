@@ -7,6 +7,5 @@
   </synonym>
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
-  <content>Enum.ВКМ_ВидыДоговоровКонтрагентов</content>
   <content>Document.ВКМ_ОбслуживаниеКлиента</content>
 </mdclass:Subsystem>
