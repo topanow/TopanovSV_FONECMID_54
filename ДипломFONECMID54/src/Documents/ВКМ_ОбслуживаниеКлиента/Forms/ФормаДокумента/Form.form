@@ -603,6 +603,10 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Объект.ВыполненныеРаботы.ЧасыКОплатеКлиенту</segments>
       </dataPath>
+      <handlers>
+        <event>OnChange</event>
+        <name>ВКМ_ВыполненныеРаботыВКМ_ЧасыКОплатеКлиентуПриИзменении</name>
+      </handlers>
       <extendedTooltip>
         <name>ВКМ_ВыполненныеРаботыВКМ_ЧасыКОплатеКлиентуРасширеннаяПодсказка</name>
         <id>55</id>
@@ -793,12 +797,16 @@
   </commandInterface>
   <extInfo xsi:type="form:DocumentFormExtInfo">
     <handlers>
+      <event>AfterWrite</event>
+      <name>ПослеЗаписи</name>
+    </handlers>
+    <handlers>
       <event>OnReadAtServer</event>
       <name>ПриЧтенииНаСервере</name>
     </handlers>
     <handlers>
-      <event>AfterWrite</event>
-      <name>ПослеЗаписи</name>
+      <event>BeforeWriteAtServer</event>
+      <name>ПередЗаписьюНаСервере</name>
     </handlers>
     <repostOnWrite>true</repostOnWrite>
   </extInfo>
