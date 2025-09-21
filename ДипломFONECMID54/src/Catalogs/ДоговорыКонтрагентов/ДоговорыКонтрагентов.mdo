@@ -153,24 +153,6 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="e1b3f689-4049-488a-9863-8065d98190fc">
-    <name>ВКМ_НачалоДействияДоговора</name>
-    <synonym>
-      <key>ru</key>
-      <value>НачалоДействияДоговора</value>
-    </synonym>
-    <type>
-      <types>Date</types>
-      <dateQualifiers>
-        <dateFractions>Date</dateFractions>
-      </dateQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
   <attributes uuid="379b563a-e9c8-423c-85d5-0a9ef02f7266">
     <name>ВКМ_СуммаАбонентскойПлаты</name>
     <synonym>
@@ -214,6 +196,24 @@
     <synonym>
       <key>ru</key>
       <value>ОкончаниеДействияДоговора</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c70c608d-091d-4083-9f0a-e64a166e6dbf">
+    <name>ВКМ_НачалоДействияДоговора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало действия договора</value>
     </synonym>
     <type>
       <types>Date</types>
