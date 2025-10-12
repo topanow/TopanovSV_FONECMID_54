@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9e15309e-983a-4727-9299-5c39fdacaeac">
+  <producedTypes>
+    <managerType typeId="98090653-d92b-430d-903a-c36d37b34758" valueTypeId="921b6f61-91ca-4667-802a-c7e3885db857"/>
+    <valueManagerType typeId="0a93dd0a-aba1-4d17-8d7e-4134ad9f88cb" valueTypeId="b2c2405c-0d40-4d7e-a2cd-118ed1a6b932"/>
+    <valueKeyType typeId="263a9f7c-6c0b-43c9-a82c-df00d5e810df" valueTypeId="91f419c8-db78-4077-a4d9-d012222a56be"/>
+  </producedTypes>
+  <name>ВКМ_ИдентификаторГруппыДляОповещения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификатор группы для оповещения</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

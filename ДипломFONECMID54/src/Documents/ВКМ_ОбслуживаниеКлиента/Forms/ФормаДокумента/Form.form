@@ -603,10 +603,6 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Объект.ВыполненныеРаботы.ЧасыКОплатеКлиенту</segments>
       </dataPath>
-      <handlers>
-        <event>OnChange</event>
-        <name>ВКМ_ВыполненныеРаботыВКМ_ЧасыКОплатеКлиентуПриИзменении</name>
-      </handlers>
       <extendedTooltip>
         <name>ВКМ_ВыполненныеРаботыВКМ_ЧасыКОплатеКлиентуРасширеннаяПодсказка</name>
         <id>55</id>
@@ -791,6 +787,11 @@
     </notDefaultUseAlwaysAttributes>
     <main>true</main>
     <savedData>true</savedData>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Объект.ВыполненныеРаботы</segments>
+      </tablePath>
+    </additionalColumns>
   </attributes>
   <commandInterface>
     <navigationPanel/>

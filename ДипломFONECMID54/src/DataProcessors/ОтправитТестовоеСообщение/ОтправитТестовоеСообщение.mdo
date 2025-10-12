@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cf67113c-e03a-440f-91bc-2c395d70172a">
+  <producedTypes>
+    <objectType typeId="4b82cbca-db9d-4b51-b0c8-debb76a04823" valueTypeId="24025e32-88d5-4cf0-afd9-f04a4d6c846e"/>
+    <managerType typeId="f2bed204-c149-4156-854e-bde440a47c10" valueTypeId="ca6baaa5-7d8e-4122-b48c-2b4821eb1c0c"/>
+  </producedTypes>
+  <name>ОтправитТестовоеСообщение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отправит тестовое сообщение</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОтправитТестовоеСообщение.Form.Форма</defaultForm>
+  <forms uuid="40052737-c221-471b-ac74-eb7ab8c4e85c">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>
