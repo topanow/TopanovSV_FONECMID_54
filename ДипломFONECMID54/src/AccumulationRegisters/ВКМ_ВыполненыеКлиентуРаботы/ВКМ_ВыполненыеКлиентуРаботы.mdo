@@ -41,7 +41,8 @@
     <type>
       <types>Number</types>
       <numberQualifiers>
-        <precision>10</precision>
+        <precision>15</precision>
+        <scale>2</scale>
       </numberQualifiers>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
@@ -49,10 +50,10 @@
     <fullTextSearch>Use</fullTextSearch>
   </resources>
   <dimensions uuid="1fb059db-1fbb-4c5c-854d-237dddb1a47e">
-    <name>Контрагент</name>
+    <name>Клиент</name>
     <synonym>
       <key>ru</key>
-      <value>Контрагент</value>
+      <value>Клиент</value>
     </synonym>
     <type>
       <types>CatalogRef.Контрагенты</types>
