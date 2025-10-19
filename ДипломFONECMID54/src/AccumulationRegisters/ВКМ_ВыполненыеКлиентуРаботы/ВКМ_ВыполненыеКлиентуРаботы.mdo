@@ -14,6 +14,7 @@
     <value>Выполненые клиенту работы</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
   <dataLockControlMode>Managed</dataLockControlMode>
   <enableTotalsSplitting>true</enableTotalsSplitting>
   <resources uuid="0ef698f4-af45-4713-afd1-662da8d5baac">

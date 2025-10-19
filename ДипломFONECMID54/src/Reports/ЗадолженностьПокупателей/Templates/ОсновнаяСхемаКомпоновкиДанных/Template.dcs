@@ -24,9 +24,22 @@
 			<dataPath>СуммаОстаток</dataPath>
 			<field>СуммаОстаток</field>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Клиент</dataPath>
+			<field>Клиент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Клиент</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
-	ЗадолженностьПокупателейОстатки.Клиент КАК Клиент,
+	ЗадолженностьПокупателейОстатки.Контрагент КАК Контрагент,
 	ЗадолженностьПокупателейОстатки.Договор КАК Договор,
 	ЗадолженностьПокупателейОстатки.СуммаОстаток КАК СуммаОстаток
 ИЗ
