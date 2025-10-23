@@ -11,4 +11,5 @@
   <content>AccumulationRegister.ВКМ_ВыполненыеКлиентуРаботы</content>
   <content>Constant.ВКМ_ИдентификаторГруппыДляОповещения</content>
   <content>Constant.ВКМ_ТокенУправленияТелеграмБотом</content>
+  <content>DataProcessor.ВКМ_МассовоеСозданиеАктов</content>
 </mdclass:Subsystem>

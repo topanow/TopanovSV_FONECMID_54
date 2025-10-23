@@ -410,4 +410,11 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
+  <templates uuid="c2c23144-fe1b-4cd5-b3df-a28f9aa9e8bc">
+    <name>ПФ_MXL_АктОбОказанныхУслугах</name>
+    <synonym>
+      <key>ru</key>
+      <value>Акта об оказанных услугах</value>
+    </synonym>
+  </templates>
 </mdclass:Document>

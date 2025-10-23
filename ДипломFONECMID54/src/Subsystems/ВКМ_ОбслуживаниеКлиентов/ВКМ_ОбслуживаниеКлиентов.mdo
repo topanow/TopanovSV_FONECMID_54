@@ -12,4 +12,5 @@
   </picture>
   <content>Document.ВКМ_ОбслуживаниеКлиента</content>
   <content>DataProcessor.ОтправитТестовоеСообщение</content>
+  <content>DataProcessor.ВКМ_МассовоеСозданиеАктов</content>
 </mdclass:Subsystem>
