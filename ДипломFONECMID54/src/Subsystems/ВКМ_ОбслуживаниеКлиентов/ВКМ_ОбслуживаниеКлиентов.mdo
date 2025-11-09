@@ -13,4 +13,10 @@
   <content>Document.ВКМ_ОбслуживаниеКлиента</content>
   <content>DataProcessor.ОтправитТестовоеСообщение</content>
   <content>DataProcessor.ВКМ_МассовоеСозданиеАктов</content>
+  <content>InformationRegister.ВКМ_УсловияОплатыСотрудников</content>
+  <content>Document.ВКМ_НачислениеЗарплаты</content>
+  <content>InformationRegister.ВКМ_ГрафикиРаботы</content>
+  <content>Document.ВКМ_НачислениеФиксированнойПремии</content>
+  <content>Catalog.ВКМ_ГрафикиРаботы</content>
+  <content>InformationRegister.ВКМ_УсловияУдержанийСотрудников</content>
 </mdclass:Subsystem>

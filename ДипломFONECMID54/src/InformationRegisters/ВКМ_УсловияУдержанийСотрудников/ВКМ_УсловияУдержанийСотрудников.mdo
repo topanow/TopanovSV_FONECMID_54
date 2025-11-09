@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3904e03c-2583-4549-b6df-6a83a9792194">
+  <producedTypes>
+    <selectionType typeId="a108ae31-2472-4095-8bb5-df3dd0b37421" valueTypeId="3802c484-ca2b-4fc5-bdb0-9053ed7a9103"/>
+    <listType typeId="c38942b8-ae91-4f47-a1b3-e61663659ad0" valueTypeId="e852bac8-9a5e-489a-b9e0-79b321368430"/>
+    <managerType typeId="3642bb0b-8d36-4c96-b474-b2e68782cbd4" valueTypeId="0ace95d0-1d33-4874-962e-941ed65ce22a"/>
+    <recordSetType typeId="f0063d44-e8c8-453d-8da7-007b535f663e" valueTypeId="b16be0c0-a4ec-4300-a599-2645cd932c9d"/>
+    <recordKeyType typeId="4614c035-67a3-418f-9a1c-5acd7e36292d" valueTypeId="6d4cb364-183b-4c4f-a827-14e6a66f2b2d"/>
+    <recordType typeId="405cbe01-74c6-4dac-9368-c3b340cc5c35" valueTypeId="0388dda0-73a6-4c51-a0d0-3e33728cc2fe"/>
+    <recordManagerType typeId="3700a9a1-6d8d-4d1f-b2a3-b9ec9b9dbd6d" valueTypeId="3b60754e-006b-4d3f-ae74-26f02f7ed93d"/>
+  </producedTypes>
+  <name>ВКМ_УсловияУдержанийСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Условия удержаний сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ВКМ_УсловияУдержанийСотрудников.Form.ФормаЗаписи</defaultRecordForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="981ed7a3-cd4d-4cc0-a5fd-76d927dbdc55">
+    <name>СтавкаНДФЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ставка НДФЛ</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="8875317e-48f6-4de5-83ec-21bc7d99de43">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="72d40d46-e759-4396-88c2-135b2d5a7670">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ce0f2009-e9c8-422c-8b3e-b4ceb82f892b">
+  <producedTypes>
+    <selectionType typeId="e89ce16e-b564-4201-bf5a-2c19e4afcd9f" valueTypeId="8640ca59-92b1-4059-b129-66b7f30f05c6"/>
+    <listType typeId="baea1ea4-8fc7-4887-bfc0-9e0d0eab9139" valueTypeId="7340a81e-3419-4919-9ce1-3cfad8816cdd"/>
+    <managerType typeId="558c5c18-ff92-423a-81cf-3d205be2b7be" valueTypeId="2dc89dc0-cda7-4d9a-a507-4682defae49b"/>
+    <recordSetType typeId="1fc0a051-1d29-45d9-b9ab-1549e51639a9" valueTypeId="d8363d4c-6fdd-472b-bc74-63bb8c45ee3a"/>
+    <recordKeyType typeId="62470c46-2678-445f-b368-11de22218e09" valueTypeId="b9d394de-12fb-49b8-984a-8f84633d6488"/>
+    <recordType typeId="c933f3b3-cfa8-45a3-92be-ffdf91f86507" valueTypeId="33276797-557d-416a-bcc4-8c2ee5c9c472"/>
+  </producedTypes>
+  <name>ВКМ_ВыполненныеСотрудникомРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполненные сотрудником работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultListForm>AccumulationRegister.ВКМ_ВыполненныеСотрудникомРаботы.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="ed7332ef-b118-4e31-9a45-e0ac6c55ea6c">
+    <name>ЧасовКОплате</name>
+    <synonym>
+      <key>ru</key>
+      <value>Часов к оплате</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="b4e0a277-98c4-4891-b7a4-64c1dbf927ef">
+    <name>СуммаКОплате</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма к оплате</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="ad4e5e59-ee36-4496-bd28-a504e9fc84f9">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <forms uuid="05c9e111-7697-473e-88ae-87a833ae948b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:AccumulationRegister>

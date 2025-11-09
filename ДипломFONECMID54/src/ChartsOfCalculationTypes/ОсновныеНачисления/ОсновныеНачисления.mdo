@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="177fefa5-c8ab-413e-9560-2cc51d9c90f1">
+  <producedTypes>
+    <objectType typeId="e76c9a88-1578-46ce-b924-e55483b69dc5" valueTypeId="c6322e76-ca02-46ee-abd5-08b2693a16a1"/>
+    <refType typeId="50082beb-491c-40dd-9a46-34c6c639a58d" valueTypeId="82e4e171-3146-4d24-a809-46b7dcc1f061"/>
+    <selectionType typeId="028f2e72-f939-499d-9be1-963e462d1fa6" valueTypeId="2909c92e-06c6-41d1-bda9-9a1a60f41035"/>
+    <listType typeId="96e05a40-fa04-457a-96a7-e8b0f2a55c62" valueTypeId="ae8f08b3-45c1-49d6-a677-b886cac0647d"/>
+    <managerType typeId="d394ec7a-9cc0-4321-b0b0-4571a93b039f" valueTypeId="1b4e329a-aaee-49b4-92b2-c94db30e17ae"/>
+    <displacingCalculationTypesType typeId="8d15257a-d8b4-41b7-97c7-fa9ee0c946ec" valueTypeId="fc25e527-ea20-473d-8273-aee4c5ec2f15"/>
+    <displacingCalculationTypesRowType typeId="6c27d69e-1b88-48d4-b3da-700fb5557513" valueTypeId="d143a51a-d3ff-4e33-96f9-baff1346c328"/>
+    <baseCalculationTypesType typeId="7cd2df07-ec47-493a-8746-70827147171e" valueTypeId="8a2d101d-3670-4b72-833a-1d1898e9bafd"/>
+    <baseCalculationTypesRowType typeId="69fcbe58-75a6-4984-a129-349d7cfa0abf" valueTypeId="29d46b89-ef9a-4736-a41c-3fce930a3e39"/>
+    <leadingCalculationTypesType typeId="7066aacd-20a0-463c-9d13-7030baa47c9f" valueTypeId="733d5817-a86e-400e-9e49-b41b36b3b1da"/>
+    <leadingCalculationTypesRowType typeId="7c7b939e-d778-46af-8b9d-e2c09c121a28" valueTypeId="f1716139-c99b-416b-88dc-f6b36d9b9b60"/>
+  </producedTypes>
+  <name>ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCalculationTypes.ОсновныеНачисления.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfCalculationTypes.ОсновныеНачисления.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <dependenceOnCalculationTypes>OnActionPeriod</dependenceOnCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</baseCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ДополнительныеНачисления</baseCalculationTypes>
+  <actionPeriodUse>true</actionPeriodUse>
+  <predefined>
+    <items id="2bf97cbc-d751-4ac0-8e72-9d2f09d3e6ab">
+      <name>Оклад</name>
+      <description>Оклад</description>
+      <code xsi:type="core:StringValue">
+        <value>1</value>
+      </code>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>
