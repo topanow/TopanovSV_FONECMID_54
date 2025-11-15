@@ -20,4 +20,6 @@
   <content>Catalog.ВКМ_ГрафикиРаботы</content>
   <content>InformationRegister.ВКМ_УсловияУдержанийСотрудников</content>
   <content>AccumulationRegister.ВКМ_ВзаиморасчетыССотрудниками</content>
+  <content>Document.ВКМ_ГрафикОтпусков</content>
+  <content>InformationRegister.ВКМ_ПлановыеЕжегодныеОтпуска</content>
 </mdclass:Subsystem>
