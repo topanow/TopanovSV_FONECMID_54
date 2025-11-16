@@ -125,7 +125,7 @@
     </extInfo>
   </items>
   <items xsi:type="form:Table">
-    <name>ОтпускаСотрудников</name>
+    <name>ОтпускаСотрудниковПлан</name>
     <id>10</id>
     <visible>true</visible>
     <enabled>true</enabled>
@@ -343,8 +343,138 @@
         <textEdit>true</textEdit>
       </extInfo>
     </items>
+    <items xsi:type="form:FormField">
+      <name>ОтпускаСотрудниковДатаНачалаФакт</name>
+      <id>46</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.ОтпускаСотрудников.ДатаНачалаФакт</segments>
+      </dataPath>
+      <handlers>
+        <event>OnChange</event>
+        <name>ОтпускаСотрудниковДатаНачалаФактПриИзменении</name>
+      </handlers>
+      <extendedTooltip>
+        <name>ОтпускаСотрудниковДатаНачалаФактРасширеннаяПодсказка</name>
+        <id>48</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ОтпускаСотрудниковДатаНачалаФактКонтекстноеМеню</name>
+        <id>47</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
+      <name>ОтпускаСотрудниковДатаОкончанияФакт</name>
+      <id>40</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.ОтпускаСотрудников.ДатаОкончанияФакт</segments>
+      </dataPath>
+      <handlers>
+        <event>OnChange</event>
+        <name>ОтпускаСотрудниковДатаОкончанияФактПриИзменении</name>
+      </handlers>
+      <extendedTooltip>
+        <name>ОтпускаСотрудниковДатаОкончанияФактРасширеннаяПодсказка</name>
+        <id>42</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ОтпускаСотрудниковДатаОкончанияФактКонтекстноеМеню</name>
+        <id>41</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
+      <name>ОтпускаСотрудниковКоличествоДнейФакт</name>
+      <id>43</id>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.ОтпускаСотрудников.КоличествоДнейФакт</segments>
+      </dataPath>
+      <extendedTooltip>
+        <name>ОтпускаСотрудниковКоличествоДнейФактРасширеннаяПодсказка</name>
+        <id>45</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ОтпускаСотрудниковКоличествоДнейФактКонтекстноеМеню</name>
+        <id>44</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
     <autoCommandBar>
-      <name>ОтпускаСотрудниковКоманднаяПанель</name>
+      <name>ОтпускаСотрудниковПланКоманднаяПанель</name>
       <id>12</id>
       <horizontalAlign>Left</horizontalAlign>
       <autoFill>true</autoFill>
@@ -354,10 +484,10 @@
       <name>ОтпускаСотрудниковПриИзменении</name>
     </handlers>
     <searchStringAddition>
-      <name>ОтпускаСотрудниковСтрокаПоиска</name>
+      <name>ОтпускаСотрудниковПланСтрокаПоиска</name>
       <id>14</id>
       <extendedTooltip>
-        <name>ОтпускаСотрудниковСтрокаПоискаРасширеннаяПодсказка</name>
+        <name>ОтпускаСотрудниковПланСтрокаПоискаРасширеннаяПодсказка</name>
         <id>16</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -367,20 +497,20 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ОтпускаСотрудниковСтрокаПоискаКонтекстноеМеню</name>
+        <name>ОтпускаСотрудниковПланСтрокаПоискаКонтекстноеМеню</name>
         <id>15</id>
         <autoFill>true</autoFill>
       </contextMenu>
-      <source>ОтпускаСотрудников</source>
+      <source>ОтпускаСотрудниковПлан</source>
       <extInfo xsi:type="form:SearchStringAdditionExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
       </extInfo>
     </searchStringAddition>
     <viewStatusAddition>
-      <name>ОтпускаСотрудниковСостояниеПросмотра</name>
+      <name>ОтпускаСотрудниковПланСостояниеПросмотра</name>
       <id>17</id>
       <extendedTooltip>
-        <name>ОтпускаСотрудниковСостояниеПросмотраРасширеннаяПодсказка</name>
+        <name>ОтпускаСотрудниковПланСостояниеПросмотраРасширеннаяПодсказка</name>
         <id>19</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -390,21 +520,21 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ОтпускаСотрудниковСостояниеПросмотраКонтекстноеМеню</name>
+        <name>ОтпускаСотрудниковПланСостояниеПросмотраКонтекстноеМеню</name>
         <id>18</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>ViewStatusAddition</type>
-      <source>ОтпускаСотрудников</source>
+      <source>ОтпускаСотрудниковПлан</source>
       <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
       </extInfo>
     </viewStatusAddition>
     <searchControlAddition>
-      <name>ОтпускаСотрудниковУправлениеПоиском</name>
+      <name>ОтпускаСотрудниковПланУправлениеПоиском</name>
       <id>20</id>
       <extendedTooltip>
-        <name>ОтпускаСотрудниковУправлениеПоискомРасширеннаяПодсказка</name>
+        <name>ОтпускаСотрудниковПланУправлениеПоискомРасширеннаяПодсказка</name>
         <id>22</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -414,18 +544,18 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ОтпускаСотрудниковУправлениеПоискомКонтекстноеМеню</name>
+        <name>ОтпускаСотрудниковПланУправлениеПоискомКонтекстноеМеню</name>
         <id>21</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>SearchControlAddition</type>
-      <source>ОтпускаСотрудников</source>
+      <source>ОтпускаСотрудниковПлан</source>
       <extInfo xsi:type="form:SearchControlAdditionExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
       </extInfo>
     </searchControlAddition>
     <extendedTooltip>
-      <name>ОтпускаСотрудниковРасширеннаяПодсказка</name>
+      <name>ОтпускаСотрудниковПланРасширеннаяПодсказка</name>
       <id>13</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
@@ -435,7 +565,7 @@
       </extInfo>
     </extendedTooltip>
     <contextMenu>
-      <name>ОтпускаСотрудниковКонтекстноеМеню</name>
+      <name>ОтпускаСотрудниковПланКонтекстноеМеню</name>
       <id>11</id>
       <autoFill>true</autoFill>
     </contextMenu>

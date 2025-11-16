@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8e443fc7-c987-4a76-9354-0032d5491c6d">
+  <producedTypes>
+    <objectType typeId="d3062018-e74c-4c46-a61d-2675cf8e0614" valueTypeId="fd046de3-5310-41a3-979b-3995741e5043"/>
+    <managerType typeId="f979dd63-3874-48ee-b089-15eafc8452e0" valueTypeId="63073ca5-554a-4fff-8db9-362eade631dc"/>
+  </producedTypes>
+  <name>ВКМ_АнализВыставленныхАктов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ выставленных актов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВКМ_АнализВыставленныхАктов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="d23cd119-ae02-42cc-90eb-cd62bff9f184">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
